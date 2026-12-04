@@ -1,0 +1,7 @@
+{
+  "name": "filipecams",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FilipeCams — versão HTML único, empacotada num executável",
+  "main": "main.js"
+}
